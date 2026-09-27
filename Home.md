@@ -1,1 +1,1 @@
-Welcome to the SlicerRadioembolizationDosimetry wiki!
+### Welcome to the Taranis Dosimetry Suite wiki!
